@@ -1,5 +1,4 @@
 # JVM
-![](https://raw.githubusercontent.com/wiki/Lishuaihao/images/jvm1.webp)
 ## 运行时数据区域ch
 ### 程序计数器
 ```
