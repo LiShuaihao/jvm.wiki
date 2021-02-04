@@ -1,5 +1,5 @@
 # JVM
-![jvm结构](images/jvm1.webp)
+![jvm结构](images/jvm2.jpeg)
 ## 运行时数据区域
 ### 程序计数器
 ```
